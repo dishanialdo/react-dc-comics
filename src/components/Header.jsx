@@ -14,15 +14,30 @@ const links = [
 function Header() {
     return (
         <header>
-            <nav>
-                <ul>
-                    {links.map((link) => (
-                        <li key={link.id}>
-                            <a href={link.url}>{link.text}</a>
-                        </li>
-                    ))}
-                </ul>
-            </nav>
+            <div className="container header-content">
+
+                <img
+                    className="logo"
+                    src="/img/dc-logo.png"
+                    alt="DC Comics"
+                />
+
+                <nav>
+                    <ul>
+                        {links.map((link) => (
+                            <li key={link.id}>
+                                <a
+                                    href={link.url}
+                                    className={link.text === 'Comics' ? 'active' : ''}
+                                >
+                                    {link.text}
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
+                </nav>
+
+            </div>
         </header>
     )
 }
