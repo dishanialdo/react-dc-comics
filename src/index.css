@@ -514,3 +514,391 @@ main .container {
 .shop-cart button:hover {
     background-color: #0066cc;
 }
+
+/* RESPONSIVE - TABLET */
+
+@media screen and (max-width: 1024px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .comics-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .videos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* RESPONSIVE - SMARTPHONE */
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .comics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .videos-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .shop-cart {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .shop-card button {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .current-series {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+}
+
+/* MENU HAMBURGER */
+
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    color: #0282f9;
+    font-size: 32px;
+    cursor: pointer;
+    padding: 8px;
+}
+
+
+/* HEADER RESPONSIVE - SMARTPHONE E TABLET */
+
+@media screen and (max-width: 1024px) {
+
+    header {
+        position: relative;
+        z-index: 100;
+    }
+
+    header .header-content {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 80px;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    header .logo {
+        width: 60px;
+        height: auto;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    header nav.nav-open {
+        display: block;
+        max-height: 65vh;
+        overflow-y: auto;
+    }
+
+    header nav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 0;
+        margin: 0;
+    }
+
+    header nav li {
+        width: 100%;
+        height: auto;
+        list-style: none;
+    }
+
+    header nav ul li a {
+        display: block;
+        height: auto;
+        line-height: 1.4;
+        padding: 15px 20px;
+        border-bottom: 1px solid #eeeeee;
+    }
+
+    header nav ul li a.active {
+        color: #0282f9;
+        background-color: #f0f7ff;
+        border-bottom: 1px solid #eeeeee;
+    }
+
+}
+
+/* JUMBOTRON RESPONSIVE - TABLET */
+
+@media screen and (max-width: 1024px) {
+
+    .jumbotron {
+        height: 300px;
+    }
+
+    .jumbotron::before {
+        background-position: center center;
+    }
+
+}
+
+
+/* JUMBOTRON RESPONSIVE - SMARTPHONE */
+
+@media screen and (max-width: 600px) {
+
+    .jumbotron {
+        height: 200px;
+    }
+
+    .jumbotron::before {
+        background-position: center center;
+    }
+
+}
+
+/* BUY COMICS RESPONSIVE - TABLET */
+
+@media screen and (max-width: 1024px) {
+
+    .buy-comics {
+        padding: 30px 0;
+    }
+
+    .buy-comics ul {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 30px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .buy-comics li {
+        width: 100%;
+        list-style: none;
+    }
+
+    .buy-comics li a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .buy-comics li img {
+        width: 45px;
+        height: 50px;
+        object-fit: contain;
+        margin: 0;
+    }
+
+    .buy-comics li span {
+        font-size: 13px;
+    }
+
+}
+
+
+/* BUY COMICS RESPONSIVE - SMARTPHONE */
+
+@media screen and (max-width: 600px) {
+
+    .buy-comics ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 15px;
+    }
+
+    .buy-comics li img {
+        width: 40px;
+        height: 45px;
+    }
+
+    .buy-comics li span {
+        font-size: 11px;
+    }
+
+    .buy-comics li:last-child {
+        grid-column: 1 / -1;
+    }
+
+}
+
+/* ALLINEAMENTO PRODOTTI SHOP */
+
+.shop-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.shop-card button {
+    margin-top: auto;
+    min-height: 44px;
+}
+
+/* FOOTER RESPONSIVE - TABLET */
+
+@media screen and (max-width: 1024px) {
+
+    .footer-top {
+        background-size: cover;
+    }
+
+    .footer-content {
+        height: auto;
+        min-height: 0;
+        padding: 35px 0;
+        background-size: 45%;
+        background-position: right center;
+    }
+
+    .footer-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+        width: 60%;
+        height: auto;
+    }
+
+    .footer-bottom-content {
+        flex-wrap: wrap;
+        justify-content: center;
+        height: auto;
+        gap: 25px;
+        padding: 25px 0;
+    }
+
+    .socials {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+}
+
+
+/* FOOTER RESPONSIVE - SMARTPHONE */
+
+@media screen and (max-width: 600px) {
+
+    .footer-content {
+        background-image: none;
+        padding: 30px 0;
+    }
+
+    .footer-links {
+        width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 15px;
+    }
+
+    .footer-section h3 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .footer-section li a {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .footer-bottom-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .signup {
+        min-height: 44px;
+    }
+
+    .socials {
+        width: 100%;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .socials h3 {
+        width: 100%;
+        text-align: center;
+        margin: 0 0 10px;
+    }
+
+    .socials img {
+        width: 30px;
+        height: 30px;
+    }
+
+}
+
+/* RIFINITURA FOOTER RESPONSIVE */
+
+@media screen and (max-width: 1024px) {
+
+    .footer-content .footer-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: auto;
+        grid-auto-flow: row;
+        gap: 25px;
+    }
+
+    .footer-links .footer-section {
+        grid-column: auto;
+        grid-row: auto;
+        width: auto;
+        margin: 0;
+    }
+
+    .footer-content {
+        background-size: 35%;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .footer-content .footer-links {
+        width: 100%;
+        gap: 25px 15px;
+    }
+
+    .footer-content {
+        background-image: none;
+    }
+
+    .footer-section a {
+        overflow-wrap: break-word;
+    }
+
+}

@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
 
 const links = [
@@ -15,6 +16,7 @@ const links = [
 
 function Header() {
     const location = useLocation()
+    const [menuOpen, setMenuOpen] = useState(false)
 
     return (
         <header>
@@ -26,12 +28,26 @@ function Header() {
                     alt="DC Comics"
                 />
 
-                <nav>
+                <button
+                    className="hamburger"
+                    onClick={() => setMenuOpen(!menuOpen)}
+                    aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+                    aria-expanded={menuOpen}
+                    aria-controls="main-navigation"
+                >
+                    {menuOpen ? '✕' : '☰'}
+                </button>
+
+                <nav
+                    id="main-navigation"
+                    className={menuOpen ? 'nav-open' : ''}
+                >
                     <ul>
                         {links.map((link) => (
                             <li key={link.id}>
                                 <NavLink
                                     to={link.url}
+                                    onClick={() => setMenuOpen(false)}
                                     className={({ isActive }) =>
                                         isActive ||
                                             (location.pathname === '/' && link.text === 'Comics')
