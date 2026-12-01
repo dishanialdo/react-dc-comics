@@ -1,17 +1,21 @@
+import { NavLink, useLocation } from 'react-router-dom'
+
 const links = [
-    { id: 1, text: 'Characters', url: '#' },
-    { id: 2, text: 'Comics', url: '#' },
-    { id: 3, text: 'Movies', url: '#' },
-    { id: 4, text: 'TV', url: '#' },
-    { id: 5, text: 'Games', url: '#' },
-    { id: 6, text: 'Collectibles', url: '#' },
-    { id: 7, text: 'Videos', url: '#' },
-    { id: 8, text: 'Fans', url: '#' },
-    { id: 9, text: 'News', url: '#' },
-    { id: 10, text: 'Shop', url: '#' }
+    { id: 1, text: 'Characters', url: '/characters' },
+    { id: 2, text: 'Comics', url: '/comics' },
+    { id: 3, text: 'Movies', url: '/movies' },
+    { id: 4, text: 'TV', url: '/tv' },
+    { id: 5, text: 'Games', url: '/games' },
+    { id: 6, text: 'Collectibles', url: '/collectibles' },
+    { id: 7, text: 'Videos', url: '/videos' },
+    { id: 8, text: 'Fans', url: '/fans' },
+    { id: 9, text: 'News', url: '/news' },
+    { id: 10, text: 'Shop', url: '/shop' }
 ]
 
 function Header() {
+    const location = useLocation()
+
     return (
         <header>
             <div className="container header-content">
@@ -26,12 +30,17 @@ function Header() {
                     <ul>
                         {links.map((link) => (
                             <li key={link.id}>
-                                <a
-                                    href={link.url}
-                                    className={link.text === 'Comics' ? 'active' : ''}
+                                <NavLink
+                                    to={link.url}
+                                    className={({ isActive }) =>
+                                        isActive ||
+                                            (location.pathname === '/' && link.text === 'Comics')
+                                            ? 'active'
+                                            : ''
+                                    }
                                 >
                                     {link.text}
-                                </a>
+                                </NavLink>
                             </li>
                         ))}
                     </ul>

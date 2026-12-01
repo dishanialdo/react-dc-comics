@@ -360,3 +360,157 @@ main .container {
     margin: 0;
     z-index: 2;
 }
+
+.movie-image {
+    overflow: hidden;
+}
+
+.movies-grid .card img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.movies-grid .card:hover img {
+    transform: scale(1.05);
+}
+
+.character-image {
+    overflow: hidden;
+}
+
+.characters-grid .card img {
+    transition: transform 0.4s ease;
+}
+
+.characters-grid .card:hover img {
+    transform: scale(1.05);
+}
+
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.video-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.video-image img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.video-card:hover img {
+    transform: scale(1.05);
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #0282f9;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.video-card a {
+    text-decoration: none;
+    color: white;
+}
+
+.video-card h3 {
+    font-size: 16px;
+    margin-top: 15px;
+    text-transform: uppercase;
+}
+
+.news-card {
+    color: white;
+}
+
+.news-card h3 {
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.news-card p {
+    font-size: 14px;
+    color: #cccccc;
+    line-height: 1.5;
+}
+
+.news-card:hover img {
+    transform: scale(1.05);
+}
+
+.shop-cart {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: white;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.shop-image {
+    overflow: hidden;
+    background-color: white;
+}
+
+.shop-grid .card img {
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.shop-card:hover img {
+    transform: scale(1.05);
+}
+
+.shop-card {
+    color: white;
+}
+
+.shop-card p {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.shop-card button,
+.shop-cart button {
+    background-color: #0282f9;
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.shop-card button {
+    width: 100%;
+}
+
+.shop-card button:hover,
+.shop-cart button:hover {
+    background-color: #0066cc;
+}
