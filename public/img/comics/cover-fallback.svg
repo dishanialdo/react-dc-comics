@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="DC Comics cover unavailable">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#262626" />
+      <stop offset="100%" stop-color="#141414" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0282f9" />
+      <stop offset="100%" stop-color="#005cb8" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)" />
+  <rect x="24" y="24" width="552" height="552" fill="none" stroke="#333333" stroke-width="3" />
+  <rect x="24" y="24" width="552" height="10" fill="url(#accent)" />
+  <circle cx="300" cy="245" r="96" fill="none" stroke="#0282f9" stroke-width="10" />
+  <circle cx="300" cy="245" r="80" fill="#0282f9" fill-opacity="0.12" />
+  <text x="300" y="272" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="bold" letter-spacing="4">DC</text>
+  <text x="300" y="405" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" letter-spacing="3">COVER UNAVAILABLE</text>
+  <text x="300" y="442" text-anchor="middle" fill="#959595" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">DC COMICS</text>
+</svg>

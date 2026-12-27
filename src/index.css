@@ -124,7 +124,7 @@ nav a:hover {
 
 main {
     background-color: #1c1c1c;
-    padding: 0 20px 30px;
+    padding: 0 20px 40px;
 }
 
 .comics-container {
@@ -169,18 +169,6 @@ main {
     font-weight: normal;
     text-transform: uppercase;
     margin-top: 12px;
-}
-
-.load-more {
-    display: block;
-    margin: 30px auto 0;
-    background-color: #0282f9;
-    color: white;
-    border: none;
-    padding: 12px 50px;
-    font-weight: bold;
-    text-transform: uppercase;
-    cursor: pointer;
 }
 
 .buy-comics {

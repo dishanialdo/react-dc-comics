@@ -1,6 +1,14 @@
 import comics from '../data/comics'
 
+const FALLBACK_COVER = '/img/comics/cover-fallback.svg'
+
 function Main() {
+    const handleImageError = (event) => {
+        if (event.currentTarget.dataset.fallbackApplied) return
+        event.currentTarget.dataset.fallbackApplied = 'true'
+        event.currentTarget.src = FALLBACK_COVER
+    }
+
     return (
         <main>
             <div className="container">
@@ -9,13 +17,15 @@ function Main() {
                 <div className="comics-grid">
                     {comics.map((comic) => (
                         <div className="card" key={comic.id}>
-                            <img src={comic.thumb} alt={comic.title} />
+                            <img
+                                src={comic.thumb || FALLBACK_COVER}
+                                alt={comic.title}
+                                onError={handleImageError}
+                            />
                             <h3>{comic.series}</h3>
                         </div>
                     ))}
                 </div>
-
-                <button className="load-more">LOAD MORE</button>
             </div>
         </main>
     )
